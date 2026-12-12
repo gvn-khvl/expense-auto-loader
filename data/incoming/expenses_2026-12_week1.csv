@@ -1,0 +1,15 @@
+transaction_date,description,merchant,category,amount,payment_method
+2026-12-01,Lunch,Campus Canteen,Food,95.00,Cash
+2026-12-01,Jeep to school,City Bus,Transport,26.00,Cash
+2026-12-02,Iced latte,Corner Cafe,Food,185.25,E-wallet
+2026-12-02,Train fare,Metro Rail,Transport,45.00,E-wallet
+2026-12-03,Weekly groceries,FreshMart,Groceries,1240.50,Debit card
+2026-12-03,Ramen,Noodle House,Food,265.00,E-wallet
+2026-12-04,Mobile load,MobileOne,Bills,300.00,E-wallet
+2026-12-04,Printing thesis draft,PrintPoint,Education,148.00,Cash
+2026-12-05,Pizza night,Pizza Corner,Food,520.75,Debit card
+2026-12-05,Ride home,QuickRide,Transport,212.50,E-wallet
+2026-12-06,Movie,StarCinema,Entertainment,380.00,Debit card
+2026-12-06,Vitamins,CarePlus Pharmacy,Health,455.00,Cash
+2026-12-07,Internet bill,FiberNet Internet,Bills,1499.00,Debit card
+2026-12-07,Lunch with friends,Golden Spoon Diner,Food,345.25,E-wallet

@@ -1,0 +1,15 @@
+transaction_date,description,merchant,category,amount,payment_method
+2026-12-07,Lunch with friends,Golden Spoon Diner,Food,345.25,E-wallet
+12/08/2026,  Coffee  ,Corner Cafe,food,"₱120.25",gcash
+"Dec 8, 2026",Bus fare,City Bus,TRANSPORT,26,cash
+2026-12-09,Online course,LearnOnline,Education,"1,250.00",Debit
+2026-12-09,Refund,Online Bazaar,Shopping,-350.00,E-wallet
+2026-12-09,Snacks,,Food,60.00,Cash
+2026-13-01,Groceries,Green Market,Groceries,640.00,Cash
+2026-12-10,Water bill,AquaFlow Water,Bills,abc,Debit card
+2026-12-10,Headphones,TechZone,Shopping,1899.00,Crypto
+2026-12-10,Dinner,Noodle House,Food,240.00,Maya
+2026-12-10,Dinner,Noodle House,Food,240.00,Maya
+2030-01-01,Concert ticket,StarCinema,Entertainment,2500.00,Debit card
+2026-12-11,Gym day pass,FitZone Gym,Health,150.00,E-wallet
+2026-12-11,Ride to mall,quickride,Transport,185.00,E-WALLET
